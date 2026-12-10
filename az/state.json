@@ -1,0 +1,142 @@
+{
+ "gen": 11,
+ "games": 5389223,
+ "positions": 58704446,
+ "history": [
+  {
+   "gen": 1,
+   "time": "2026-12-10T00:36Z",
+   "games": 207602,
+   "positions": 4774838,
+   "value_mse": 233.6,
+   "policy_kl": 0.3697,
+   "win_ce": 0.5112,
+   "pa": 1.1443,
+   "total_games": 207602,
+   "seconds": 1370
+  },
+  {
+   "gen": 2,
+   "time": "2026-12-10T01:50Z",
+   "games": 307343,
+   "positions": 5511914,
+   "value_mse": 230.0,
+   "policy_kl": 0.3466,
+   "win_ce": 0.5133,
+   "pa": 1.1876,
+   "total_games": 514945,
+   "seconds": 2702
+  },
+  {
+   "gen": 3,
+   "time": "2026-12-10T03:01Z",
+   "games": 530980,
+   "positions": 4778820,
+   "value_mse": 223.6,
+   "policy_kl": 0.3269,
+   "win_ce": 0.5191,
+   "pa": 1.5203,
+   "total_games": 1045925,
+   "seconds": 2259
+  },
+  {
+   "gen": 4,
+   "time": "2026-12-10T04:20Z",
+   "games": 538212,
+   "positions": 5355601,
+   "value_mse": 219.2,
+   "policy_kl": 0.2842,
+   "win_ce": 0.5214,
+   "pa": 1.8358,
+   "total_games": 1584137,
+   "seconds": 2354
+  },
+  {
+   "gen": 5,
+   "time": "2026-12-10T05:37Z",
+   "games": 500359,
+   "positions": 4987522,
+   "value_mse": 220.3,
+   "policy_kl": 0.2707,
+   "win_ce": 0.5219,
+   "pa": 2.0673,
+   "total_games": 2084496,
+   "seconds": 2701
+  },
+  {
+   "gen": 6,
+   "time": "2026-12-10T06:26Z",
+   "games": 584987,
+   "positions": 4679414,
+   "value_mse": 221.0,
+   "policy_kl": 0.2547,
+   "win_ce": 0.5209,
+   "pa": 2.3483,
+   "total_games": 2669483,
+   "seconds": 2370
+  },
+  {
+   "gen": 7,
+   "time": "2026-12-10T07:07Z",
+   "games": 574899,
+   "positions": 4599192,
+   "value_mse": 221.2,
+   "policy_kl": 0.2457,
+   "win_ce": 0.5209,
+   "pa": 2.5722,
+   "total_games": 3244382,
+   "seconds": 1692
+  },
+  {
+   "gen": 8,
+   "time": "2026-12-10T07:52Z",
+   "games": 478402,
+   "positions": 5721144,
+   "value_mse": 222.7,
+   "policy_kl": 0.2402,
+   "win_ce": 0.5205,
+   "pa": 2.7311,
+   "total_games": 3722784,
+   "seconds": 2702
+  },
+  {
+   "gen": 9,
+   "time": "2026-12-10T08:34Z",
+   "games": 532092,
+   "positions": 5320517,
+   "value_mse": 223.5,
+   "policy_kl": 0.2357,
+   "win_ce": 0.5199,
+   "pa": 2.9346,
+   "total_games": 4254876,
+   "seconds": 2130
+  },
+  {
+   "gen": 10,
+   "time": "2026-12-10T09:15Z",
+   "games": 574948,
+   "positions": 6292998,
+   "value_mse": 222.6,
+   "policy_kl": 0.2332,
+   "win_ce": 0.5203,
+   "pa": 3.0536,
+   "total_games": 4829824,
+   "seconds": 2367
+  },
+  {
+   "gen": 11,
+   "time": "2026-12-10T10:00Z",
+   "games": 559399,
+   "positions": 6682486,
+   "value_mse": 222.3,
+   "policy_kl": 0.2293,
+   "win_ce": 0.5207,
+   "pa": 3.1905,
+   "total_games": 5389223,
+   "seconds": 1970
+  }
+ ],
+ "used": [],
+ "extras_latest": {},
+ "last_run": "48506016084"
+}
